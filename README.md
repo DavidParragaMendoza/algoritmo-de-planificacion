@@ -15,9 +15,6 @@ La aplicación incluye la representación gráfica y lógica de los siguientes a
 * **Entorno de Desarrollo (IDE):** Visual Studio 2022
 * **Interfaz Gráfica (GUI):** C++ WinForms with CLR (Common Language Runtime)
 
-## 👨‍💻 Integrantes
-* **Ronald David Parraga Mendoza**
-
 ## ⚙️ Requisitos y Configuración
 Para ejecutar este proyecto de manera local, necesitas:
 1. Tener instalado **Microsoft Visual Studio 2022**.
@@ -27,3 +24,12 @@ Para ejecutar este proyecto de manera local, necesitas:
 
 ## 🏫 Contexto Académico
 Este software ha sido diseñado con un enfoque estrictamente educativo para la comunidad estudiantil de la **UPSE**, con el fin de proporcionar un entorno visual donde la teoría de la gestión de procesos se pueda observar en la práctica a través de una interfaz amigable.
+
+## 👨‍💻 Integrantes
+* **Ronald David Parraga Mendoza**
+
+## 📫 Redes:
+
+* 💼 **LinkedIn:** [David Parraga Mendoza](https://www.linkedin.com/in/davidparragamendoza/)
+* 🐦 **X (Twitter):** [@DavidParragaMen](https://x.com/DavidParragaMen)
+
